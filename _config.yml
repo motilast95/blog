@@ -1,0 +1,9 @@
+title: "Marc Last"
+description: "Marc Last — research blog."
+highlighter: rouge
+permalink: /:year/:month/:day/:title/
+baseurl: "/blog"
+url: "https://motilast95.github.io"
+plugins:
+  - jekyll-sitemap
+  - jekyll-feed
