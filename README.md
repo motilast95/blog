@@ -1,22 +1,21 @@
 ﻿# Blog
 
-This is a minimal Jekyll blog, adapted from Gregory Gundersen's theme, hosted on GitHub Pages.
+Source for my blog: **https://motilast95.github.io/blog/**
 
-## Features
-- Clean, minimal design with consistent typography
-- Markdown-based content authoring
-- MathJax support for mathematical notation
-- RSS feed and sitemap
-- Responsive layout
+A minimal Jekyll blog adapted from [Gregory Gundersen's blog theme](https://github.com/gwgundersen/blog-theme) and hosted free on GitHub Pages.
 
-## Setup
+## Documentation
 
-1. This repository (motilast95/blog) is already set up with the theme files.
-2. Enable GitHub Pages in Settings > Pages, selecting the **main** branch and **/ (root)** folder.
-3. Push changes to GitHub — the site will build automatically.
+Everything about how the site works and how to maintain it lives in [`docs/`](docs/index.md):
 
-## Sample Post
+- [How the blog works](docs/how-it-works.md) — build pipeline, file map, URLs
+- [Writing a post](docs/writing-posts.md) — front matter, Markdown, math, images
+- [Publishing changes](docs/publishing.md) — GitHub Desktop, browser editor, OpenCode, or git
+- [Customizing the site](docs/customizing.md) — title, nav, CSS, pages, domain
 
-Check _posts/2026-12-22-intro.md for an example post structure.
+## Quick workflow
 
-Happy writing!
+1. Write a post: create `_posts/YYYY-MM-DD-short-title.md` (template in [writing-posts.md](docs/writing-posts.md))
+2. Commit in GitHub Desktop (Summary + **Commit to main**)
+3. Click **Push origin**
+4. Wait ~30–60 s — the live site rebuilds automatically
